@@ -1,6 +1,6 @@
 # disaster-and-remorse
 
-A desk sized version of Lohen from Genshin impacts spear. Its about 16 inches long not exactly fully decoratively lore accurate did my best with onshape though.
+A desk sized version of Lohen's spear (from genshin impact). Its about 16 inches long not exactly fully decoratively lore accurate did my best with onshape though.
 
 https://cad.onshape.com/documents/a9ae0e82e45b233e48284590/w/beb97639ac62863c7750ab61/e/f083afc66bacfd86e14f62b4?renderMode=0&uiState=6b0b9074e2600a239efe1519
 
